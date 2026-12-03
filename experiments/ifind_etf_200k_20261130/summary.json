@@ -1,0 +1,307 @@
+{
+  "selected": "pullback_60d_5d",
+  "parameters": {
+    "family": "pullback",
+    "lookback": 60,
+    "step": 5
+  },
+  "candidates": 18,
+  "training": {
+    "2024": [
+      "2024-04-08",
+      "2024-12-31"
+    ],
+    "2025": [
+      "2025-01-01",
+      "2025-12-31"
+    ]
+  },
+  "test": [
+    "2026-01-01",
+    "2026-11-30"
+  ],
+  "rows": 2112,
+  "sessions": 704,
+  "train_top": [
+    {
+      "name": "pullback_60d_5d",
+      "score": 0.06822456433621227,
+      "mean_score": 0.10973283162724892
+    },
+    {
+      "name": "pullback_60d_10d",
+      "score": -0.022570467323750898,
+      "mean_score": -0.010809610143428877
+    },
+    {
+      "name": "pullback_20d_5d",
+      "score": -0.058154314933935636,
+      "mean_score": 0.009500437729712569
+    },
+    {
+      "name": "pullback_20d_10d",
+      "score": -0.08210836071463734,
+      "mean_score": 0.006565870554318648
+    },
+    {
+      "name": "pullback_40d_5d",
+      "score": -0.10100755758098967,
+      "mean_score": 0.03880693158716603
+    }
+  ],
+  "results": [
+    {
+      "period": "2024",
+      "label": "pullback_60d_5d",
+      "case": "base",
+      "nav": 223855.6248,
+      "net_return": 0.11927812400000004,
+      "max_drawdown": -0.04102065788748965,
+      "orders": 30,
+      "fees_and_slippage": 1377.9752,
+      "exposure": 0.2112942840955005
+    },
+    {
+      "period": "2024",
+      "label": "pullback_60d_5d",
+      "case": "stress",
+      "nav": 221913.87893,
+      "net_return": 0.10956939465000004,
+      "max_drawdown": -0.04134483031378777,
+      "orders": 30,
+      "fees_and_slippage": 3197.8210700000004,
+      "exposure": 0.21139797227880064
+    },
+    {
+      "period": "2025",
+      "label": "pullback_60d_5d",
+      "case": "base",
+      "nav": 247386.6085500001,
+      "net_return": 0.2369330427500005,
+      "max_drawdown": -0.08002025023348236,
+      "orders": 52,
+      "fees_and_slippage": 2581.4914500000004,
+      "exposure": 0.2690516352890289
+    },
+    {
+      "period": "2025",
+      "label": "pullback_60d_5d",
+      "case": "stress",
+      "nav": 243554.67527000012,
+      "net_return": 0.2177733763500007,
+      "max_drawdown": -0.08223687280624581,
+      "orders": 51,
+      "fees_and_slippage": 6012.6247299999995,
+      "exposure": 0.2692071097854599
+    },
+    {
+      "period": "2026",
+      "label": "pullback_60d_5d",
+      "case": "base",
+      "nav": 198784.42345000006,
+      "net_return": -0.006077882749999652,
+      "max_drawdown": -0.12754098713749185,
+      "orders": 31,
+      "fees_and_slippage": 1389.6765500000001,
+      "exposure": 0.19458545942647199
+    },
+    {
+      "period": "2026",
+      "label": "pullback_60d_5d",
+      "case": "stress",
+      "nav": 196915.02246999997,
+      "net_return": -0.015424887650000163,
+      "max_drawdown": -0.12816718488924883,
+      "orders": 33,
+      "fees_and_slippage": 3218.7775300000003,
+      "exposure": 0.19456567465793856
+    },
+    {
+      "period": "2026",
+      "label": "pullback_60d_5d",
+      "case": "delay",
+      "nav": 193470.51670000004,
+      "net_return": -0.032647416499999804,
+      "max_drawdown": -0.13614167764023288,
+      "orders": 30,
+      "fees_and_slippage": 1393.0833000000002,
+      "exposure": 0.1948101738080802
+    },
+    {
+      "period": "2026_to_pre_rally",
+      "label": "pullback_60d_5d",
+      "case": "base",
+      "nav": 198784.42345000006,
+      "net_return": -0.006077882749999652,
+      "max_drawdown": -0.12754098713749185,
+      "orders": 31,
+      "fees_and_slippage": 1389.6765500000001,
+      "exposure": 0.1963788737990662
+    },
+    {
+      "period": "2024",
+      "label": "equal_buy_hold",
+      "case": "base",
+      "nav": 238252.55624999997,
+      "net_return": 0.19126278124999985,
+      "max_drawdown": -0.1283575203657401,
+      "orders": 3,
+      "fees_and_slippage": 104.94375000000001,
+      "exposure": 0.9004231511012396
+    },
+    {
+      "period": "2024",
+      "label": "quarter_buy_hold",
+      "case": "base",
+      "nav": 210577.60554999998,
+      "net_return": 0.0528880277499999,
+      "max_drawdown": -0.043139932396232705,
+      "orders": 3,
+      "fees_and_slippage": 39.89445,
+      "exposure": 0.26086712781982685
+    },
+    {
+      "period": "2024",
+      "label": "510300.SH",
+      "case": "base",
+      "nav": 225150.0615,
+      "net_return": 0.12575030750000016,
+      "max_drawdown": -0.11426294879541565,
+      "orders": 1,
+      "fees_and_slippage": 94.9385,
+      "exposure": 0.8982373261236797
+    },
+    {
+      "period": "2024",
+      "label": "513120.SH",
+      "case": "base",
+      "nav": 227370.62155,
+      "net_return": 0.13685310775000015,
+      "max_drawdown": -0.14506492937859172,
+      "orders": 1,
+      "fees_and_slippage": 94.97845,
+      "exposure": 0.9014919167768305
+    },
+    {
+      "period": "2024",
+      "label": "588000.SH",
+      "case": "base",
+      "nav": 262286.1228,
+      "net_return": 0.31143061400000005,
+      "max_drawdown": -0.17699387219930074,
+      "orders": 1,
+      "fees_and_slippage": 94.9772,
+      "exposure": 0.9014725078219468
+    },
+    {
+      "period": "2025",
+      "label": "equal_buy_hold",
+      "case": "base",
+      "nav": 278709.94085,
+      "net_return": 0.39354970425,
+      "max_drawdown": -0.12971480342944386,
+      "orders": 3,
+      "fees_and_slippage": 104.85915,
+      "exposure": 0.9123599824976929
+    },
+    {
+      "period": "2025",
+      "label": "quarter_buy_hold",
+      "case": "base",
+      "nav": 221790.54875000002,
+      "net_return": 0.10895274375000019,
+      "max_drawdown": -0.04918375461818003,
+      "orders": 3,
+      "fees_and_slippage": 39.85125,
+      "exposure": 0.2970854302720315
+    },
+    {
+      "period": "2025",
+      "label": "510300.SH",
+      "case": "base",
+      "nav": 242777.093,
+      "net_return": 0.21388546499999994,
+      "max_drawdown": -0.0910738219082976,
+      "orders": 1,
+      "fees_and_slippage": 94.907,
+      "exposure": 0.8936839864132464
+    },
+    {
+      "period": "2025",
+      "label": "513120.SH",
+      "case": "base",
+      "nav": 320913.00029999996,
+      "net_return": 0.6045650014999997,
+      "max_drawdown": -0.23452169664921474,
+      "orders": 1,
+      "fees_and_slippage": 94.9997,
+      "exposure": 0.9281978810228002
+    },
+    {
+      "period": "2025",
+      "label": "588000.SH",
+      "case": "base",
+      "nav": 272651.44765,
+      "net_return": 0.3632572382499999,
+      "max_drawdown": -0.16638775547319629,
+      "orders": 1,
+      "fees_and_slippage": 94.95234999999998,
+      "exposure": 0.9093780744654503
+    },
+    {
+      "period": "2026",
+      "label": "equal_buy_hold",
+      "case": "base",
+      "nav": 190676.23385000002,
+      "net_return": -0.04661883074999995,
+      "max_drawdown": -0.24998586528366695,
+      "orders": 3,
+      "fees_and_slippage": 104.76615,
+      "exposure": 0.8879105138308274
+    },
+    {
+      "period": "2026",
+      "label": "quarter_buy_hold",
+      "case": "base",
+      "nav": 197408.24945,
+      "net_return": -0.012958752750000024,
+      "max_drawdown": -0.07646379097204825,
+      "orders": 3,
+      "fees_and_slippage": 39.85055,
+      "exposure": 0.2480830921735251
+    },
+    {
+      "period": "2026",
+      "label": "510300.SH",
+      "case": "base",
+      "nav": 179722.63249999998,
+      "net_return": -0.1013868375000001,
+      "max_drawdown": -0.19679167648787044,
+      "orders": 1,
+      "fees_and_slippage": 94.9675,
+      "exposure": 0.871634382851976
+    },
+    {
+      "period": "2026",
+      "label": "513120.SH",
+      "case": "base",
+      "nav": 190120.8279,
+      "net_return": -0.0493958605,
+      "max_drawdown": -0.2717591057423058,
+      "orders": 1,
+      "fees_and_slippage": 94.97209999999998,
+      "exposure": 0.8914244029421039
+    },
+    {
+      "period": "2026",
+      "label": "588000.SH",
+      "case": "base",
+      "nav": 202092.02925,
+      "net_return": 0.010460146250000024,
+      "max_drawdown": -0.45010405527787123,
+      "orders": 1,
+      "fees_and_slippage": 94.97075,
+      "exposure": 0.9034192237350526
+    }
+  ]
+}

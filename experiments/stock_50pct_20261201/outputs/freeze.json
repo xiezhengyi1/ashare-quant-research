@@ -1,0 +1,45 @@
+{
+  "utc": "2026-12-01T08:29:47.417218+00:00",
+  "selected": "momentum",
+  "training_ranking": [
+    {
+      "model": "momentum",
+      "median_fold_return": "0.2526936279203389",
+      "tie_order": "1"
+    },
+    {
+      "model": "ridge",
+      "median_fold_return": "0.08624643244750296",
+      "tie_order": "0"
+    },
+    {
+      "model": "lgb",
+      "median_fold_return": "0.05974497845377602",
+      "tie_order": "2"
+    }
+  ],
+  "cutoff": "2025-12-31",
+  "primary_phase": 0,
+  "assessment_end": "2026-11-30",
+  "files": {
+    "PROTOCOL.md": "6c6319c2d04b71fc0388ec0e9b9241fdef357631c911acee06c4c1ed88f2869a",
+    "train.py": "aa702364b4b64ee782c22c9e74ef04ed9dbbd14a62e2796639487e32807132a9",
+    "score_holdout.py": "6e707e3bc07664e0d4c55f6b81e264a62aed4f30155c07fba8ebe85e7297e465",
+    "holdout_diagnostic.py": "41505abe9c867d0cad278a431fa52743acccf4b454184e55353615b7fc49a94f",
+    "freeze.py": "63e70d17c9ac01d4688c10bfe023e0c06c71a8924637bcd76b15a2b8f94df5d2",
+    "outputs/lgb.txt": "c47c540f736f0c438d3abf9956b43ae92f5fc6969c65d55da3117305ee3408f1",
+    "outputs/ridge.npz": "cdeb98203079825db440a76b66ca3e417338e1f726a24ca5670c982d8c479552",
+    "outputs/fit.json": "4ca8dced552f183140a6011f95af4ac5a4eb9b0ad883199fa88bbbcb3aeb4ebc",
+    "outputs/fold_ic.csv": "c8ad54f1fc0a477fce947530f525f6be177b92dfab1097467fafd20c8227a7eb",
+    "execution_audit/training_model_ranking.csv": "373daec9e2db9401937ed8d8eea7a8f2bf0d282948e69c8404ec245d97bb68d3",
+    "execution_audit/training_manifest.json": "917bb96357807274c43fc63f6d8b85eccba419095f6a36e335d554715761ca4d",
+    "execution_audit/portfolio_train_diagnostic.py": "f367b71d054b18885d2ee688e9dcbed1abaf57ed3cbd80f049f1917f18b84c9f",
+    "execution_audit/stock_book.py": "8338a314fecd3cc44804047e5164a7282a54e8382b7899f747036f6be84e29f8",
+    "../../quantlab/core/io.py": "f4283a1ae4fc87c6816df4cff27be03ef20bbe79f1a2130fc23641182ec73770",
+    "../../quantlab/core/backtest_actions.py": "ea499941b16fe6f12201e947949c769d74802795068eb1a40ac65da634531845",
+    "../../quantlab/core/fund_dividends.py": "4c54e62891e14f81dd86b507f47c14b11e54e1e9fb782cfb4d25ace389366e7c",
+    "../../quantlab/core/stock_dividend_tax.py": "008f49b47a59d8b16dd7f46be33fabcf0b8766d9c3f88568745ef6b57a5aab5d",
+    "data_audit/train_manifest.json": "7e9ab904e71193beda7097c4f1602aa115c4c7c53ac38a1556c8e4b1fbecbd6c",
+    "data_audit/train_field_provenance.csv": "4862695d32fce14b40e5b850195a08c0e36d5f74e9e9521d87608b03c2fab9b4"
+  }
+}

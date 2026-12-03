@@ -1,0 +1,186 @@
+{
+  "scope": "single_stock_diagnostic",
+  "stocks": [
+    "300308"
+  ],
+  "input_date_range": [
+    "2024-01-02",
+    "2025-12-31"
+  ],
+  "selected_gate": "logistic",
+  "features": [
+    "opening_gap",
+    "gap_recovery",
+    "first_30m_close_position"
+  ],
+  "threshold": 0.5,
+  "C": 1,
+  "label": {
+    "holding_stock_sessions": 5,
+    "buy_cost_rate": 0.00051,
+    "sell_cost_rate": 0.00101,
+    "commission_per_order": 5,
+    "budget": 100000,
+    "entry_limit": "prior_close_reference",
+    "exclude_actions_after_buy_through_exit": true,
+    "exclude_labels_crossing_calendar_year": true
+  },
+  "selection": "2025 accepted >=10, excluded >0, accepted net mean > all labeled net mean",
+  "final_fit_years": [
+    2024,
+    2025
+  ],
+  "model": {
+    "mean": [
+      -0.025646885021512248,
+      0.47213760277481986,
+      0.6008049655743829
+    ],
+    "scale": [
+      0.017709312453761894,
+      0.3697744325240532,
+      0.21502533863993947
+    ],
+    "coefficients": [
+      0.6910126402535862,
+      -0.5957153937315701,
+      0.5076952557829529
+    ],
+    "intercept": 0.35883357420950285,
+    "iterations": 4
+  },
+  "validation_model_fitted_on_2024": {
+    "mean": [
+      -0.03204106664701599,
+      0.42825214586024,
+      0.5863989398025103
+    ],
+    "scale": [
+      0.02200421579725341,
+      0.39990612613035065,
+      0.2603301787251422
+    ],
+    "coefficients": [
+      0.3104563651816042,
+      -0.23069497640438638,
+      0.18059348474682127
+    ],
+    "intercept": 0.11930263683778802,
+    "iterations": 3
+  },
+  "annual": {
+    "2024": {
+      "candidates": 36,
+      "candidates_accepted": 16,
+      "candidate_acceptance_rate": 0.4444444444444444,
+      "entry_fillable": 17,
+      "entry_fillable_accepted": 12,
+      "entry_fillable_cross_year_or_no_exit_date": 0,
+      "entry_fillable_holds_across_action_same_year": 0,
+      "entry_fillable_exit_unfillable_same_year_no_action": 0,
+      "labeled_acceptance_rate": 0.7058823529411765,
+      "all_labeled": {
+        "count": 17,
+        "hit_rate": 0.5294117647058824,
+        "mean_net_return": 0.020880651078579594
+      },
+      "accepted_labeled": {
+        "count": 12,
+        "hit_rate": 0.5833333333333334,
+        "mean_net_return": 0.01839573697759646
+      },
+      "excluded_labeled": {
+        "count": 5,
+        "hit_rate": 0.4,
+        "mean_net_return": 0.026844444920939115
+      }
+    },
+    "2025": {
+      "candidates": 48,
+      "candidates_accepted": 29,
+      "candidate_acceptance_rate": 0.6041666666666666,
+      "entry_fillable": 28,
+      "entry_fillable_accepted": 27,
+      "entry_fillable_cross_year_or_no_exit_date": 1,
+      "entry_fillable_holds_across_action_same_year": 1,
+      "entry_fillable_exit_unfillable_same_year_no_action": 0,
+      "labeled_acceptance_rate": 0.9615384615384616,
+      "all_labeled": {
+        "count": 26,
+        "hit_rate": 0.6153846153846154,
+        "mean_net_return": 0.04918046487557007
+      },
+      "accepted_labeled": {
+        "count": 25,
+        "hit_rate": 0.64,
+        "mean_net_return": 0.0532622725258933
+      },
+      "excluded_labeled": {
+        "count": 1,
+        "hit_rate": 0.0,
+        "mean_net_return": -0.05286472638251072
+      }
+    }
+  },
+  "by_year_stock": {
+    "2024/300308": {
+      "candidates": 36,
+      "candidates_accepted": 16,
+      "candidate_acceptance_rate": 0.4444444444444444,
+      "entry_fillable": 17,
+      "entry_fillable_accepted": 12,
+      "entry_fillable_cross_year_or_no_exit_date": 0,
+      "entry_fillable_holds_across_action_same_year": 0,
+      "entry_fillable_exit_unfillable_same_year_no_action": 0,
+      "labeled_acceptance_rate": 0.7058823529411765,
+      "all_labeled": {
+        "count": 17,
+        "hit_rate": 0.5294117647058824,
+        "mean_net_return": 0.020880651078579594
+      },
+      "accepted_labeled": {
+        "count": 12,
+        "hit_rate": 0.5833333333333334,
+        "mean_net_return": 0.01839573697759646
+      },
+      "excluded_labeled": {
+        "count": 5,
+        "hit_rate": 0.4,
+        "mean_net_return": 0.026844444920939115
+      }
+    },
+    "2025/300308": {
+      "candidates": 48,
+      "candidates_accepted": 29,
+      "candidate_acceptance_rate": 0.6041666666666666,
+      "entry_fillable": 28,
+      "entry_fillable_accepted": 27,
+      "entry_fillable_cross_year_or_no_exit_date": 1,
+      "entry_fillable_holds_across_action_same_year": 1,
+      "entry_fillable_exit_unfillable_same_year_no_action": 0,
+      "labeled_acceptance_rate": 0.9615384615384616,
+      "all_labeled": {
+        "count": 26,
+        "hit_rate": 0.6153846153846154,
+        "mean_net_return": 0.04918046487557007
+      },
+      "accepted_labeled": {
+        "count": 25,
+        "hit_rate": 0.64,
+        "mean_net_return": 0.0532622725258933
+      },
+      "excluded_labeled": {
+        "count": 1,
+        "hit_rate": 0.0,
+        "mean_net_return": -0.05286472638251072
+      }
+    }
+  },
+  "sha256": {
+    "round13/train/daily_300308.csv": "192232fb8356c56005ddf8df7ebcad0169eb61b98e145db15aa7117857e66e31",
+    "round13/train/minute.csv": "06e948901c47bba1fbaade4e60a2ae4f918dda0c49b2068b810cca7d1c178a6f",
+    "round13/train/minute_baostock_sz.300308.csv": "e6584fc74fe7a89b6b31314af2703d7ad4078caaefa284184341bac7935a561a",
+    "round14/model.py": "4eef7ebdf61afbcbe319f1c894c4ba5d642899ee2a40fe3c99cf7b7723a75824",
+    "round14/PROTOCOL.md": "472cc57d5da7638af10411f35254534dc54ea16af4fcd4044a15159162cbd885"
+  }
+}

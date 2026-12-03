@@ -1,0 +1,16 @@
+__pycache__/
+*.py[cod]
+.venv*/
+.env
+.env.*
+*.pem
+*.key
+data/
+!**/data/
+**/data/**
+!**/data/**/
+!**/data/**/*.md
+**/mlruns/
+**/round18/train/accounts.csv
+**/round18/test/accounts.csv
+**/round18/test/passive_accounts.csv

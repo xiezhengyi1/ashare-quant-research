@@ -1,0 +1,4 @@
+numpy
+pandas
+matplotlib
+baostock==0.9.4

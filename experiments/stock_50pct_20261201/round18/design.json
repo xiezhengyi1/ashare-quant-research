@@ -1,0 +1,17 @@
+{
+  "stocks": {
+    "000001": "平安银行", "000333": "美的集团", "000651": "格力电器", "000858": "五粮液",
+    "000895": "双汇发展", "002415": "海康威视", "002475": "立讯精密", "002594": "比亚迪",
+    "000338": "潍柴动力", "000157": "中联重科"
+  },
+  "initial_cash": 200000,
+  "allocation": "equal fixed independent sleeves, cash earns zero",
+  "primary": "atr2",
+  "control": "fixed",
+  "slippage": 0.0005,
+  "stress_slippage": 0.001,
+  "commission_per_order": 5,
+  "fit": [2024, 2025],
+  "test": ["2026-01-05", "2026-12-02"],
+  "target_net_return": 0.5
+}

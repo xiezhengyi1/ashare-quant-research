@@ -1,0 +1,544 @@
+{
+  "challenger": 3,
+  "selected": 3,
+  "fit_year": 2024,
+  "gate_year": 2025,
+  "stocks": [
+    "300308",
+    "000063",
+    "000725",
+    "002281"
+  ],
+  "initial_per_stock": 100000,
+  "initial_portfolio": 400000,
+  "input_date_range": [
+    "2023-12-01",
+    "2025-12-31"
+  ],
+  "trading_years": [
+    2024,
+    2025
+  ],
+  "slip": 0.0005,
+  "overseas_alert": false,
+  "selection_order": [
+    "2024 higher net return",
+    "2024 shallower drawdown",
+    "5-day window"
+  ],
+  "gates": {
+    "higher_net_return": true,
+    "drawdown_no_deeper": true,
+    "at_least_two_stocks_improve": true
+  },
+  "improved_codes": [
+    "000063",
+    "002281"
+  ],
+  "annual": {
+    "2024": {
+      "0": {
+        "portfolio": {
+          "final": 494866.31393,
+          "net_return": 0.23716578482499995,
+          "max_drawdown": -0.12480952946774782,
+          "buys": 24,
+          "sells": 23,
+          "costs": 4158.686070000001,
+          "tax": 0.0,
+          "dividends": 0.0,
+          "final_shares": {
+            "000063": 0,
+            "000725": 22600,
+            "002281": 0,
+            "300308": 0
+          }
+        },
+        "stocks": {
+          "000063": {
+            "final": 98199.23165000003,
+            "net_return": -0.018007683499999705,
+            "max_drawdown": -0.23580315669384622,
+            "buys": 10,
+            "sells": 10,
+            "costs": 1663.7683500000003,
+            "tax": 0.0,
+            "dividends": 0.0,
+            "final_shares": {
+              "000063": 0
+            }
+          },
+          "000725": {
+            "final": 99666.36671999999,
+            "net_return": -0.003336332800000119,
+            "max_drawdown": -0.07211068510000007,
+            "buys": 5,
+            "sells": 4,
+            "costs": 683.63328,
+            "tax": 0.0,
+            "dividends": 0.0,
+            "final_shares": {
+              "000725": 22600
+            }
+          },
+          "002281": {
+            "final": 168099.87180000002,
+            "net_return": 0.6809987180000003,
+            "max_drawdown": -0.2178884422878452,
+            "buys": 4,
+            "sells": 4,
+            "costs": 856.1282000000001,
+            "tax": 0.0,
+            "dividends": 0.0,
+            "final_shares": {
+              "002281": 0
+            }
+          },
+          "300308": {
+            "final": 128900.84375999996,
+            "net_return": 0.2890084375999995,
+            "max_drawdown": -0.2401519896234583,
+            "buys": 5,
+            "sells": 5,
+            "costs": 955.15624,
+            "tax": 0.0,
+            "dividends": 0.0,
+            "final_shares": {
+              "300308": 0
+            }
+          }
+        }
+      },
+      "3": {
+        "portfolio": {
+          "final": 517623.3595399999,
+          "net_return": 0.29405839884999985,
+          "max_drawdown": -0.11399310716404099,
+          "buys": 29,
+          "sells": 28,
+          "costs": 5257.6404600000005,
+          "tax": 0.0,
+          "dividends": 0.0,
+          "final_shares": {
+            "000063": 0,
+            "000725": 22900,
+            "002281": 0,
+            "300308": 0
+          }
+        },
+        "stocks": {
+          "000063": {
+            "final": 98389.71475,
+            "net_return": -0.016102852499999987,
+            "max_drawdown": -0.23428916716392134,
+            "buys": 12,
+            "sells": 12,
+            "costs": 2019.2852500000004,
+            "tax": 0.0,
+            "dividends": 0.0,
+            "final_shares": {
+              "000063": 0
+            }
+          },
+          "000725": {
+            "final": 101012.35250999997,
+            "net_return": 0.010123525099999586,
+            "max_drawdown": -0.07211068510000007,
+            "buys": 5,
+            "sells": 4,
+            "costs": 687.6474900000001,
+            "tax": 0.0,
+            "dividends": 0.0,
+            "final_shares": {
+              "000725": 22900
+            }
+          },
+          "002281": {
+            "final": 188537.45346999998,
+            "net_return": 0.8853745346999997,
+            "max_drawdown": -0.18801595726063736,
+            "buys": 5,
+            "sells": 5,
+            "costs": 1135.54653,
+            "tax": 0.0,
+            "dividends": 0.0,
+            "final_shares": {
+              "002281": 0
+            }
+          },
+          "300308": {
+            "final": 129683.83880999997,
+            "net_return": 0.29683838809999963,
+            "max_drawdown": -0.24860207050248972,
+            "buys": 7,
+            "sells": 7,
+            "costs": 1415.16119,
+            "tax": 0.0,
+            "dividends": 0.0,
+            "final_shares": {
+              "300308": 0
+            }
+          }
+        }
+      },
+      "5": {
+        "portfolio": {
+          "final": 514611.51258,
+          "net_return": 0.28652878144999994,
+          "max_drawdown": -0.11905836611732312,
+          "buys": 26,
+          "sells": 25,
+          "costs": 4677.48742,
+          "tax": 0.0,
+          "dividends": 0.0,
+          "final_shares": {
+            "000063": 0,
+            "000725": 22900,
+            "002281": 0,
+            "300308": 0
+          }
+        },
+        "stocks": {
+          "000063": {
+            "final": 98199.23165000003,
+            "net_return": -0.018007683499999705,
+            "max_drawdown": -0.23580315669384622,
+            "buys": 10,
+            "sells": 10,
+            "costs": 1663.7683500000003,
+            "tax": 0.0,
+            "dividends": 0.0,
+            "final_shares": {
+              "000063": 0
+            }
+          },
+          "000725": {
+            "final": 101012.35250999997,
+            "net_return": 0.010123525099999586,
+            "max_drawdown": -0.07211068510000007,
+            "buys": 5,
+            "sells": 4,
+            "costs": 687.6474900000001,
+            "tax": 0.0,
+            "dividends": 0.0,
+            "final_shares": {
+              "000725": 22900
+            }
+          },
+          "002281": {
+            "final": 183750.1201,
+            "net_return": 0.837501201,
+            "max_drawdown": -0.20916051109996292,
+            "buys": 4,
+            "sells": 4,
+            "costs": 887.8799,
+            "tax": 0.0,
+            "dividends": 0.0,
+            "final_shares": {
+              "002281": 0
+            }
+          },
+          "300308": {
+            "final": 131649.80832,
+            "net_return": 0.31649808320000017,
+            "max_drawdown": -0.2555036206164253,
+            "buys": 7,
+            "sells": 7,
+            "costs": 1438.19168,
+            "tax": 0.0,
+            "dividends": 0.0,
+            "final_shares": {
+              "300308": 0
+            }
+          }
+        }
+      }
+    },
+    "2025": {
+      "0": {
+        "portfolio": {
+          "final": 590387.1536900001,
+          "net_return": 0.47596788422500014,
+          "max_drawdown": -0.16157344893425796,
+          "buys": 23,
+          "sells": 21,
+          "costs": 4238.346310000001,
+          "tax": 195.5,
+          "dividends": 1955.0,
+          "final_shares": {
+            "000063": 0,
+            "000725": 0,
+            "002281": 1300,
+            "300308": 400
+          }
+        },
+        "stocks": {
+          "000063": {
+            "final": 100673.85982999999,
+            "net_return": 0.006738598299999898,
+            "max_drawdown": -0.17791289422192103,
+            "buys": 5,
+            "sells": 5,
+            "costs": 779.14017,
+            "tax": 0.0,
+            "dividends": 0.0,
+            "final_shares": {
+              "000063": 0
+            }
+          },
+          "000725": {
+            "final": 100045.11815,
+            "net_return": 0.00045118149999989754,
+            "max_drawdown": -0.05520153096613034,
+            "buys": 3,
+            "sells": 3,
+            "costs": 479.38185,
+            "tax": 123.5,
+            "dividends": 1235.0,
+            "final_shares": {
+              "000725": 0
+            }
+          },
+          "002281": {
+            "final": 96085.49528,
+            "net_return": -0.039145047200000005,
+            "max_drawdown": -0.30475656933809236,
+            "buys": 7,
+            "sells": 6,
+            "costs": 953.5047200000001,
+            "tax": 0.0,
+            "dividends": 0.0,
+            "final_shares": {
+              "002281": 1300
+            }
+          },
+          "300308": {
+            "final": 293582.68043000007,
+            "net_return": 1.9358268043000009,
+            "max_drawdown": -0.2506468927002927,
+            "buys": 8,
+            "sells": 7,
+            "costs": 2026.31957,
+            "tax": 72.0,
+            "dividends": 720.0,
+            "final_shares": {
+              "300308": 400
+            }
+          }
+        }
+      },
+      "3": {
+        "portfolio": {
+          "final": 593178.83553,
+          "net_return": 0.48294708882500004,
+          "max_drawdown": -0.13800198671979758,
+          "buys": 29,
+          "sells": 27,
+          "costs": 5835.16447,
+          "tax": 292.0,
+          "dividends": 1685.0,
+          "final_shares": {
+            "000063": 0,
+            "000725": 0,
+            "002281": 1400,
+            "300308": 400
+          }
+        },
+        "stocks": {
+          "000063": {
+            "final": 105491.57581,
+            "net_return": 0.054915758099999934,
+            "max_drawdown": -0.13454286163499496,
+            "buys": 6,
+            "sells": 6,
+            "costs": 955.4241900000001,
+            "tax": 0.0,
+            "dividends": 0.0,
+            "final_shares": {
+              "000063": 0
+            }
+          },
+          "000725": {
+            "final": 97728.90092999999,
+            "net_return": -0.022710990700000155,
+            "max_drawdown": -0.05520153096613034,
+            "buys": 3,
+            "sells": 3,
+            "costs": 474.09907,
+            "tax": 247.0,
+            "dividends": 1235.0,
+            "final_shares": {
+              "000725": 0
+            }
+          },
+          "002281": {
+            "final": 100777.24155,
+            "net_return": 0.007772415500000074,
+            "max_drawdown": -0.21146069251582889,
+            "buys": 9,
+            "sells": 8,
+            "costs": 1273.75845,
+            "tax": 0.0,
+            "dividends": 0.0,
+            "final_shares": {
+              "002281": 1400
+            }
+          },
+          "300308": {
+            "final": 289181.11724000005,
+            "net_return": 1.8918111724000006,
+            "max_drawdown": -0.24599489974061006,
+            "buys": 11,
+            "sells": 10,
+            "costs": 3131.88276,
+            "tax": 45.0,
+            "dividends": 450.0,
+            "final_shares": {
+              "300308": 400
+            }
+          }
+        }
+      },
+      "5": {
+        "portfolio": {
+          "final": 564532.5879299999,
+          "net_return": 0.4113314698249999,
+          "max_drawdown": -0.1832971566297963,
+          "buys": 27,
+          "sells": 25,
+          "costs": 5425.41207,
+          "tax": 287.0,
+          "dividends": 1635.0,
+          "final_shares": {
+            "000063": 0,
+            "000725": 0,
+            "002281": 1300,
+            "300308": 400
+          }
+        },
+        "stocks": {
+          "000063": {
+            "final": 106868.56764999998,
+            "net_return": 0.0686856764999999,
+            "max_drawdown": -0.12741963808293222,
+            "buys": 6,
+            "sells": 6,
+            "costs": 962.43235,
+            "tax": 0.0,
+            "dividends": 0.0,
+            "final_shares": {
+              "000063": 0
+            }
+          },
+          "000725": {
+            "final": 97728.90092999999,
+            "net_return": -0.022710990700000155,
+            "max_drawdown": -0.05520153096613034,
+            "buys": 3,
+            "sells": 3,
+            "costs": 474.09907,
+            "tax": 247.0,
+            "dividends": 1235.0,
+            "final_shares": {
+              "000725": 0
+            }
+          },
+          "002281": {
+            "final": 97119.10348,
+            "net_return": -0.02880896519999998,
+            "max_drawdown": -0.29724213255906873,
+            "buys": 7,
+            "sells": 6,
+            "costs": 963.89652,
+            "tax": 0.0,
+            "dividends": 0.0,
+            "final_shares": {
+              "002281": 1300
+            }
+          },
+          "300308": {
+            "final": 262816.01586999994,
+            "net_return": 1.6281601586999996,
+            "max_drawdown": -0.30407327006895724,
+            "buys": 11,
+            "sells": 10,
+            "costs": 3024.9841300000003,
+            "tax": 40.0,
+            "dividends": 400.0,
+            "final_shares": {
+              "300308": 400
+            }
+          }
+        }
+      }
+    }
+  },
+  "round15_reconciliation": [
+    {
+      "year": 2024,
+      "code": "000063",
+      "days": 242,
+      "max_daily_nav_difference": 1.4551915228366852e-11
+    },
+    {
+      "year": 2024,
+      "code": "000725",
+      "days": 242,
+      "max_daily_nav_difference": 1.4551915228366852e-11
+    },
+    {
+      "year": 2024,
+      "code": "002281",
+      "days": 242,
+      "max_daily_nav_difference": 1.4551915228366852e-11
+    },
+    {
+      "year": 2024,
+      "code": "300308",
+      "days": 242,
+      "max_daily_nav_difference": 1.4551915228366852e-11
+    },
+    {
+      "year": 2025,
+      "code": "000063",
+      "days": 243,
+      "max_daily_nav_difference": 1.4551915228366852e-11
+    },
+    {
+      "year": 2025,
+      "code": "000725",
+      "days": 243,
+      "max_daily_nav_difference": 1.4551915228366852e-11
+    },
+    {
+      "year": 2025,
+      "code": "002281",
+      "days": 243,
+      "max_daily_nav_difference": 1.4551915228366852e-11
+    },
+    {
+      "year": 2025,
+      "code": "300308",
+      "days": 243,
+      "max_daily_nav_difference": 5.820766091346741e-11
+    }
+  ],
+  "sha256": {
+    "round13/train/daily_300308.csv": "192232fb8356c56005ddf8df7ebcad0169eb61b98e145db15aa7117857e66e31",
+    "round13/train/minute_baostock_sz.300308.csv": "e6584fc74fe7a89b6b31314af2703d7ad4078caaefa284184341bac7935a561a",
+    "round14/peer/daily.csv": "4a57b2f4a07d62a25f91a9ca20540bfb28a3e6a8e277e8b68e7d1a566492f19b",
+    "round14/peer/dividends.csv": "6449a229765c183cf84f5cc36868819ee21344ee0463c9850078b985d11cbbd4",
+    "round14/peer/minute_baostock_sz.000063_2024.csv": "4ae504d1dc59dd3c05778542ff6085a5eeb321e6e079dd0de268596f94c8878d",
+    "round14/peer/minute_baostock_sz.000063_2025.csv": "f813e33d6dea31e53cca12769696d5a3118d2278e8f9cc2244bad572350b9ab2",
+    "round14/peer/minute_baostock_sz.000725_2024.csv": "a1648f842af388aaababaff6f24f8c4018ffb91351af64f3a0483fdf50fa3344",
+    "round14/peer/minute_baostock_sz.000725_2025.csv": "3febdf138c5eb5344e832cac2c594b29527ce7746af61697456bc3fab5ba3759",
+    "round14/peer/minute_baostock_sz.002281_2024.csv": "5c0219bfc5adee673388ee54c3fb105b4c408fdf101a12d1d4a06715ed3ed210",
+    "round14/peer/minute_baostock_sz.002281_2025.csv": "4aa1922dfbff450e815ced40caa9776ad3e5592115b6dd07c7a0a942040b1bfc",
+    "round15/train/accounts.csv": "8a700978785382a781a3b7632c1fca7550e57497afa91f4cadf2fb9857732b2e",
+    "round15/train/train.py": "51b8627eb6bafaa3fb4a3bb1fb0b5b43d2e22c56a16fd461ffd2eb4fd2b7e625",
+    "round15/engine.py": "f9b3ba529225fa6abe38a8214c01550f202dc93433cf825d7aedc1047afc3bb2",
+    "round16/engine.py": "2594a05bca631aa54ac08623ccb0d0f6273c355e72a68dc02eff6ec1ae119ed4",
+    "round16/PROTOCOL.md": "54a7e100b06a0b253716f8a8e3c4299847a76b03ab7765e1266317c8e7ec2e92",
+    "round16/train/train.py": "a59b6a78e76bdf8c8ed50555d924f8d8892489efd5214113b363681cbf24c5e1"
+  }
+}

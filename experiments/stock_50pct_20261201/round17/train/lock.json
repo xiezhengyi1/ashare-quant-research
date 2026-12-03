@@ -1,0 +1,44 @@
+{
+  "challenger": "atr2",
+  "selected": "atr2",
+  "fit_year": 2024,
+  "gate_year": 2025,
+  "gates": {
+    "higher_net_return": true,
+    "drawdown_no_deeper": true,
+    "at_least_two_stocks_improve": true
+  },
+  "improved_codes": [
+    "000063",
+    "002281",
+    "300308"
+  ],
+  "reconciled_rules": [
+    "fixed",
+    "low3"
+  ],
+  "initial_per_stock": 100000,
+  "sha256": {
+    "round13/train/daily_300308.csv": "192232fb8356c56005ddf8df7ebcad0169eb61b98e145db15aa7117857e66e31",
+    "round13/train/minute_baostock_sz.300308.csv": "e6584fc74fe7a89b6b31314af2703d7ad4078caaefa284184341bac7935a561a",
+    "round14/peer/daily.csv": "4a57b2f4a07d62a25f91a9ca20540bfb28a3e6a8e277e8b68e7d1a566492f19b",
+    "round14/peer/dividends.csv": "6449a229765c183cf84f5cc36868819ee21344ee0463c9850078b985d11cbbd4",
+    "round14/peer/minute_baostock_sz.000063_2024.csv": "4ae504d1dc59dd3c05778542ff6085a5eeb321e6e079dd0de268596f94c8878d",
+    "round14/peer/minute_baostock_sz.000063_2025.csv": "f813e33d6dea31e53cca12769696d5a3118d2278e8f9cc2244bad572350b9ab2",
+    "round14/peer/minute_baostock_sz.000725_2024.csv": "a1648f842af388aaababaff6f24f8c4018ffb91351af64f3a0483fdf50fa3344",
+    "round14/peer/minute_baostock_sz.000725_2025.csv": "3febdf138c5eb5344e832cac2c594b29527ce7746af61697456bc3fab5ba3759",
+    "round14/peer/minute_baostock_sz.002281_2024.csv": "5c0219bfc5adee673388ee54c3fb105b4c408fdf101a12d1d4a06715ed3ed210",
+    "round14/peer/minute_baostock_sz.002281_2025.csv": "4aa1922dfbff450e815ced40caa9776ad3e5592115b6dd07c7a0a942040b1bfc",
+    "data_audit/train_csi800_2023_2025/calendars/day.txt": "02b2796b5e8f929891c20c0430df125727204b9df59def3d0fd1aa888e619c11",
+    "data_audit/train_csi800_2023_2025/features/sz300308/high.day.bin": "80f21772d75092760f4c61aa1bfe720bd9e5f43a8d53123c79afd9a029a7044b",
+    "data_audit/train_csi800_2023_2025/features/sz300308/low.day.bin": "90e205e0539075e713168036de7aea7863f54d160b6be72489176607dcbf625b",
+    "data_audit/train_csi800_2023_2025/features/sz300308/close.day.bin": "ad400a59f5957c9ee8c40ce395accc0ad062248ed1abc6c22f321af1812a8fb5",
+    "data_audit/train_csi800_2023_2025/features/sz300308/factor.day.bin": "76b30dfce6b08507970facc42443be161eddd1d3df2a59918b0fbf9787108f86",
+    "round16/train/accounts.csv": "b5827b5f3ee356d781d1652f59753e5a1d1bda86dc54b449dfa4979d55c2022b",
+    "round15/train/train.py": "51b8627eb6bafaa3fb4a3bb1fb0b5b43d2e22c56a16fd461ffd2eb4fd2b7e625",
+    "round15/engine.py": "f9b3ba529225fa6abe38a8214c01550f202dc93433cf825d7aedc1047afc3bb2",
+    "round17/protocol.md": "674c2ebfb12d9c13e90464f8bf4b8fb6f54bc281ceb5fb32c7b3115a0dd0dbd0",
+    "round17/engine.py": "fd3e4fb02d6d733949dfc249bf640744503a25f54f7a176234acb2b866337dc8",
+    "round17/train/train.py": "2c32c0aa14cc9d155c2f719598e6c6c8629d04868736f7459bda22ad5125f322"
+  }
+}

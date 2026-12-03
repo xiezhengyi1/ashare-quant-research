@@ -1,0 +1,25 @@
+{
+  "symbol": "300308",
+  "sample": [
+    2024,
+    2025
+  ],
+  "execution": "minute",
+  "selected_exit": "invalidation",
+  "ranking": {
+    "invalidation": {
+      "ret": 0.2890084375999995,
+      "drawdown": -0.2506468927002927
+    },
+    "ma": {
+      "ret": 0.2227161341999997,
+      "drawdown": -0.27910185460566705
+    }
+  },
+  "sha256": {
+    "daily_300308.csv": "192232fb8356c56005ddf8df7ebcad0169eb61b98e145db15aa7117857e66e31",
+    "PROTOCOL.md": "74aaf509040c7561e1a1587e92e2c74210f8fb44d8ca2790817890fe739593b3",
+    "train.py": "16127ee91e990083cfcd1f97c3448671d1b0ead817ae280a457fafd5b0375e29",
+    "minute.csv": "06e948901c47bba1fbaade4e60a2ae4f918dda0c49b2068b810cca7d1c178a6f"
+  }
+}

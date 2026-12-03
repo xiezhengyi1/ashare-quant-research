@@ -1,0 +1,327 @@
+{
+  "scope": "registered_four_stock_panel",
+  "stocks": [
+    "000063",
+    "000725",
+    "002281",
+    "300308"
+  ],
+  "input_date_range": [
+    "2024-01-02",
+    "2025-12-31"
+  ],
+  "selected_gate": "unfiltered",
+  "features": [
+    "opening_gap",
+    "gap_recovery",
+    "first_30m_close_position"
+  ],
+  "threshold": 0.5,
+  "C": 1,
+  "label": {
+    "holding_stock_sessions": 5,
+    "buy_cost_rate": 0.00051,
+    "sell_cost_rate": 0.00101,
+    "commission_per_order": 5,
+    "budget": 100000,
+    "entry_limit": "prior_close_reference",
+    "exclude_actions_after_buy_through_exit": true,
+    "exclude_labels_crossing_calendar_year": true
+  },
+  "selection": "2025 accepted >=10, excluded >0, accepted net mean > all labeled net mean",
+  "final_fit_years": [],
+  "model": null,
+  "validation_model_fitted_on_2024": {
+    "mean": [
+      -0.01869722218999606,
+      0.5569813266006596,
+      0.6190726482583513
+    ],
+    "scale": [
+      0.017320892269864153,
+      0.45588275953770213,
+      0.2756742815595047
+    ],
+    "coefficients": [
+      0.006723567403961379,
+      0.1961914772817832,
+      0.012379868155729237
+    ],
+    "intercept": 0.29118905516797317,
+    "iterations": 4
+  },
+  "annual": {
+    "2024": {
+      "candidates": 133,
+      "candidates_accepted": 133,
+      "candidate_acceptance_rate": 1.0,
+      "entry_fillable": 50,
+      "entry_fillable_accepted": 50,
+      "entry_fillable_cross_year_or_no_exit_date": 1,
+      "entry_fillable_holds_across_action_same_year": 0,
+      "entry_fillable_exit_unfillable_same_year_no_action": 0,
+      "labeled_acceptance_rate": 1.0,
+      "all_labeled": {
+        "count": 49,
+        "hit_rate": 0.5714285714285714,
+        "mean_net_return": 0.020604182365830448
+      },
+      "accepted_labeled": {
+        "count": 49,
+        "hit_rate": 0.5714285714285714,
+        "mean_net_return": 0.020604182365830448
+      },
+      "excluded_labeled": {
+        "count": 0,
+        "hit_rate": null,
+        "mean_net_return": null
+      }
+    },
+    "2025": {
+      "candidates": 131,
+      "candidates_accepted": 131,
+      "candidate_acceptance_rate": 1.0,
+      "entry_fillable": 51,
+      "entry_fillable_accepted": 51,
+      "entry_fillable_cross_year_or_no_exit_date": 1,
+      "entry_fillable_holds_across_action_same_year": 1,
+      "entry_fillable_exit_unfillable_same_year_no_action": 0,
+      "labeled_acceptance_rate": 1.0,
+      "all_labeled": {
+        "count": 49,
+        "hit_rate": 0.6530612244897959,
+        "mean_net_return": 0.03156068007255068
+      },
+      "accepted_labeled": {
+        "count": 49,
+        "hit_rate": 0.6530612244897959,
+        "mean_net_return": 0.03156068007255068
+      },
+      "excluded_labeled": {
+        "count": 0,
+        "hit_rate": null,
+        "mean_net_return": null
+      }
+    }
+  },
+  "by_year_stock": {
+    "2024/000063": {
+      "candidates": 41,
+      "candidates_accepted": 41,
+      "candidate_acceptance_rate": 1.0,
+      "entry_fillable": 17,
+      "entry_fillable_accepted": 17,
+      "entry_fillable_cross_year_or_no_exit_date": 0,
+      "entry_fillable_holds_across_action_same_year": 0,
+      "entry_fillable_exit_unfillable_same_year_no_action": 0,
+      "labeled_acceptance_rate": 1.0,
+      "all_labeled": {
+        "count": 17,
+        "hit_rate": 0.6470588235294118,
+        "mean_net_return": 0.01595995526933219
+      },
+      "accepted_labeled": {
+        "count": 17,
+        "hit_rate": 0.6470588235294118,
+        "mean_net_return": 0.01595995526933219
+      },
+      "excluded_labeled": {
+        "count": 0,
+        "hit_rate": null,
+        "mean_net_return": null
+      }
+    },
+    "2024/000725": {
+      "candidates": 25,
+      "candidates_accepted": 25,
+      "candidate_acceptance_rate": 1.0,
+      "entry_fillable": 6,
+      "entry_fillable_accepted": 6,
+      "entry_fillable_cross_year_or_no_exit_date": 1,
+      "entry_fillable_holds_across_action_same_year": 0,
+      "entry_fillable_exit_unfillable_same_year_no_action": 0,
+      "labeled_acceptance_rate": 1.0,
+      "all_labeled": {
+        "count": 5,
+        "hit_rate": 0.6,
+        "mean_net_return": 0.005825448036406544
+      },
+      "accepted_labeled": {
+        "count": 5,
+        "hit_rate": 0.6,
+        "mean_net_return": 0.005825448036406544
+      },
+      "excluded_labeled": {
+        "count": 0,
+        "hit_rate": null,
+        "mean_net_return": null
+      }
+    },
+    "2024/002281": {
+      "candidates": 31,
+      "candidates_accepted": 31,
+      "candidate_acceptance_rate": 1.0,
+      "entry_fillable": 10,
+      "entry_fillable_accepted": 10,
+      "entry_fillable_cross_year_or_no_exit_date": 0,
+      "entry_fillable_holds_across_action_same_year": 0,
+      "entry_fillable_exit_unfillable_same_year_no_action": 0,
+      "labeled_acceptance_rate": 1.0,
+      "all_labeled": {
+        "count": 10,
+        "hit_rate": 0.5,
+        "mean_net_return": 0.03541873878291592
+      },
+      "accepted_labeled": {
+        "count": 10,
+        "hit_rate": 0.5,
+        "mean_net_return": 0.03541873878291592
+      },
+      "excluded_labeled": {
+        "count": 0,
+        "hit_rate": null,
+        "mean_net_return": null
+      }
+    },
+    "2024/300308": {
+      "candidates": 36,
+      "candidates_accepted": 36,
+      "candidate_acceptance_rate": 1.0,
+      "entry_fillable": 17,
+      "entry_fillable_accepted": 17,
+      "entry_fillable_cross_year_or_no_exit_date": 0,
+      "entry_fillable_holds_across_action_same_year": 0,
+      "entry_fillable_exit_unfillable_same_year_no_action": 0,
+      "labeled_acceptance_rate": 1.0,
+      "all_labeled": {
+        "count": 17,
+        "hit_rate": 0.5294117647058824,
+        "mean_net_return": 0.020880651078579594
+      },
+      "accepted_labeled": {
+        "count": 17,
+        "hit_rate": 0.5294117647058824,
+        "mean_net_return": 0.020880651078579594
+      },
+      "excluded_labeled": {
+        "count": 0,
+        "hit_rate": null,
+        "mean_net_return": null
+      }
+    },
+    "2025/000063": {
+      "candidates": 27,
+      "candidates_accepted": 27,
+      "candidate_acceptance_rate": 1.0,
+      "entry_fillable": 7,
+      "entry_fillable_accepted": 7,
+      "entry_fillable_cross_year_or_no_exit_date": 0,
+      "entry_fillable_holds_across_action_same_year": 0,
+      "entry_fillable_exit_unfillable_same_year_no_action": 0,
+      "labeled_acceptance_rate": 1.0,
+      "all_labeled": {
+        "count": 7,
+        "hit_rate": 0.7142857142857143,
+        "mean_net_return": 0.0008234230168746899
+      },
+      "accepted_labeled": {
+        "count": 7,
+        "hit_rate": 0.7142857142857143,
+        "mean_net_return": 0.0008234230168746899
+      },
+      "excluded_labeled": {
+        "count": 0,
+        "hit_rate": null,
+        "mean_net_return": null
+      }
+    },
+    "2025/000725": {
+      "candidates": 19,
+      "candidates_accepted": 19,
+      "candidate_acceptance_rate": 1.0,
+      "entry_fillable": 3,
+      "entry_fillable_accepted": 3,
+      "entry_fillable_cross_year_or_no_exit_date": 0,
+      "entry_fillable_holds_across_action_same_year": 0,
+      "entry_fillable_exit_unfillable_same_year_no_action": 0,
+      "labeled_acceptance_rate": 1.0,
+      "all_labeled": {
+        "count": 3,
+        "hit_rate": 0.6666666666666666,
+        "mean_net_return": -0.006437415730302136
+      },
+      "accepted_labeled": {
+        "count": 3,
+        "hit_rate": 0.6666666666666666,
+        "mean_net_return": -0.006437415730302136
+      },
+      "excluded_labeled": {
+        "count": 0,
+        "hit_rate": null,
+        "mean_net_return": null
+      }
+    },
+    "2025/002281": {
+      "candidates": 37,
+      "candidates_accepted": 37,
+      "candidate_acceptance_rate": 1.0,
+      "entry_fillable": 13,
+      "entry_fillable_accepted": 13,
+      "entry_fillable_cross_year_or_no_exit_date": 0,
+      "entry_fillable_holds_across_action_same_year": 0,
+      "entry_fillable_exit_unfillable_same_year_no_action": 0,
+      "labeled_acceptance_rate": 1.0,
+      "all_labeled": {
+        "count": 13,
+        "hit_rate": 0.6923076923076923,
+        "mean_net_return": 0.02164073252791887
+      },
+      "accepted_labeled": {
+        "count": 13,
+        "hit_rate": 0.6923076923076923,
+        "mean_net_return": 0.02164073252791887
+      },
+      "excluded_labeled": {
+        "count": 0,
+        "hit_rate": null,
+        "mean_net_return": null
+      }
+    },
+    "2025/300308": {
+      "candidates": 48,
+      "candidates_accepted": 48,
+      "candidate_acceptance_rate": 1.0,
+      "entry_fillable": 28,
+      "entry_fillable_accepted": 28,
+      "entry_fillable_cross_year_or_no_exit_date": 1,
+      "entry_fillable_holds_across_action_same_year": 1,
+      "entry_fillable_exit_unfillable_same_year_no_action": 0,
+      "labeled_acceptance_rate": 1.0,
+      "all_labeled": {
+        "count": 26,
+        "hit_rate": 0.6153846153846154,
+        "mean_net_return": 0.04918046487557007
+      },
+      "accepted_labeled": {
+        "count": 26,
+        "hit_rate": 0.6153846153846154,
+        "mean_net_return": 0.04918046487557007
+      },
+      "excluded_labeled": {
+        "count": 0,
+        "hit_rate": null,
+        "mean_net_return": null
+      }
+    }
+  },
+  "sha256": {
+    "round13/train/daily_300308.csv": "192232fb8356c56005ddf8df7ebcad0169eb61b98e145db15aa7117857e66e31",
+    "round13/train/minute.csv": "06e948901c47bba1fbaade4e60a2ae4f918dda0c49b2068b810cca7d1c178a6f",
+    "round13/train/minute_baostock_sz.300308.csv": "e6584fc74fe7a89b6b31314af2703d7ad4078caaefa284184341bac7935a561a",
+    "round14/peer/daily.csv": "4a57b2f4a07d62a25f91a9ca20540bfb28a3e6a8e277e8b68e7d1a566492f19b",
+    "round14/peer/minutes.csv": "0c7f1df80f701b0b9a11c5b9c9399446055be468ebe76c15cc7ffbe24a9a6eea",
+    "round14/peer/dividends.csv": "6449a229765c183cf84f5cc36868819ee21344ee0463c9850078b985d11cbbd4",
+    "round14/model.py": "4eef7ebdf61afbcbe319f1c894c4ba5d642899ee2a40fe3c99cf7b7723a75824",
+    "round14/PROTOCOL.md": "472cc57d5da7638af10411f35254534dc54ea16af4fcd4044a15159162cbd885"
+  }
+}

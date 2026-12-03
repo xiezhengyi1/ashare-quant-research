@@ -1,0 +1,51 @@
+{
+  "selected": "B_absorption",
+  "registered_utc": "2026-12-01T09:03:56.855718+00:00",
+  "ranking": [
+    {
+      "model": "B_absorption",
+      "worst": 0.0995445568574997,
+      "median": 0.2006254371,
+      "drawdown": -0.0863087828435225
+    },
+    {
+      "model": "A_persistent",
+      "worst": 0.0323214259999999,
+      "median": 0.0796668341865001,
+      "drawdown": -0.1644554888726739
+    },
+    {
+      "model": "C_ridge001",
+      "worst": -0.0400516167500001,
+      "median": 0.0595873370499999,
+      "drawdown": -0.0597942447132082
+    },
+    {
+      "model": "C_ridge010",
+      "worst": -0.0427872839499999,
+      "median": 0.0566631859499999,
+      "drawdown": -0.0638673450508825
+    }
+  ],
+  "train_end": "2025-12-31",
+  "test_end": "2026-11-30",
+  "files": {
+    "experiments/stock_50pct_20261201/round2/PROTOCOL.md": "d92a4a89f2c85eb1b1903a8a3fc0b55bba73d638256458513f455d38a6a71747",
+    "experiments/stock_50pct_20261201/round2/signals.py": "d05ea2cebe8df79b1fd2c0e35084ef1b20ba9130890d834117e0fbae8cf7b719",
+    "experiments/stock_50pct_20261201/round2/book.py": "c812009724b5b1d692cb33974583cfb9000aaabe51f7ab67b316b29b7f755201",
+    "experiments/stock_50pct_20261201/round2/share_book.py": "493d752c487eeb74e98d2677a0fff10ebbce8c18b0a197b450606e0bee2ca954",
+    "experiments/stock_50pct_20261201/round2/lock_run.py": "104641e67ed44da82c711f9ad9c189c0fd27d83b82d888d8b4a680449e6815ef",
+    "experiments/stock_50pct_20261201/round2/data/dividends_2024_2025.csv": "69fd86c1bef3f4dcf6e99f4af942dd46944cb5156920815af51bca7798723bac",
+    "experiments/stock_50pct_20261201/round2/outputs/oof.pkl": "913117bca68fdc91f0b2762463fec2ec7f1f58ea7a0fda8a4f90b5ec4083b34f",
+    "experiments/stock_50pct_20261201/round2/outputs/fit.json": "c57c0008c16815b50263a91686467258bca666c46526a47f3382b6f09609bd6b",
+    "experiments/stock_50pct_20261201/round2/outputs/books/summary.csv": "3b0f2af51826571f3b1e2bcf2e3a07e32f94a992c7f9abd422448bd7d80b04c8",
+    "experiments/stock_50pct_20261201/data_audit/train_manifest.json": "7e9ab904e71193beda7097c4f1602aa115c4c7c53ac38a1556c8e4b1fbecbd6c",
+    "experiments/stock_50pct_20261201/data_audit/dolt_test_manifest.json": "4ba88768a8b5996c469a84a9a2802b64f5ad84a0915cfa898ab413d39d8074cd",
+    "experiments/stock_50pct_20261201/execution_audit/stock_book.py": "8338a314fecd3cc44804047e5164a7282a54e8382b7899f747036f6be84e29f8",
+    "experiments/stock_50pct_20261201/execution_audit/strict_share_portfolio.py": "11155c5d2ab6da0b2a3f08163cd26da871c4a83995c35ec94fcdd420234bc0ad",
+    "quantlab/core/stock_dividend_tax.py": "008f49b47a59d8b16dd7f46be33fabcf0b8766d9c3f88568745ef6b57a5aab5d",
+    "quantlab/core/backtest_actions.py": "ea499941b16fe6f12201e947949c769d74802795068eb1a40ac65da634531845",
+    "quantlab/core/fund_dividends.py": "4c54e62891e14f81dd86b507f47c14b11e54e1e9fb782cfb4d25ace389366e7c",
+    "quantlab/core/io.py": "f4283a1ae4fc87c6816df4cff27be03ef20bbe79f1a2130fc23641182ec73770"
+  }
+}

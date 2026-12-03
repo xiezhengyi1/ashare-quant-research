@@ -1,0 +1,13 @@
+{
+  "round18/data/test/000001.csv": "d5f5200dcca6a5048f31ec0a371dae87a5c4baa001d0552a4a922c42fc6e7ad4",
+  "round18/data/test/000333.csv": "25704d367d0224f11354bb39da8f63c0836ad8bad857d47bdc678a69dc94b7e7",
+  "round18/data/test/000651.csv": "37c26951d59d34953156976f9932fe3df9ea13783b52bb13a498ab50b83efb3f",
+  "round18/data/test/000858.csv": "2a45dbe0bfb5061ed11032c86f15baf9bd95dcb98e33e23f2e4c40972e6b6ea6",
+  "round18/data/test/000895.csv": "e5fa287c5f450a740cdce95b8fa4cf85b31d40fc8d75050601b452154fd7a832",
+  "round18/data/test/002415.csv": "442da52b5aa33a00c70bc1e5d2a9f4f2f36604822d570b1720faa45bcc291197",
+  "round18/data/test/002475.csv": "8106dcc1e1ff71cc6f8bb4a289b7e6908fbf3aa71304dda7f11753d87fb4ce97",
+  "round18/data/test/002594.csv": "21f472baf028652e27cad00aaa2acbc617fd035041507188599c26dc2672a0d2",
+  "round18/data/test/000338.csv": "155741ed35cb1b26d8f2ed4a152de23a633390e1be6a169dc7ac5b20121196d1",
+  "round18/data/test/000157.csv": "63fb4cb6ac3e311da181ebf4f4e57320d451fe83e55d9465946b795a31c7a9ff",
+  "round18/rule_lock.json": "4d4aa9e22231b504c19792bed0a3c5cb0a1d15c627a7ca7e5af639d1dbf99def"
+}
